@@ -66,6 +66,10 @@
 - Skill 模板与运行纪律参考「女娲 · Skill造人术」（huashu-nuwa，MIT，Copyright (c) 2026 花叔），详见 [NOTICE.md](NOTICE.md)。
 - 引用的曾仕强著作、节目、访谈与媒体报道内容，版权归原权利人所有。
 
+## 推广视频
+
+竖屏 9:16，约 58 秒，可直接发布到视频号 / 抖音 / 小红书：`assets/promo-video.mp4`
+
 ## 支持与交流
 
 - 如果这个 Skill 对你有帮助，欢迎点个 Star，让更多中国人看到。
