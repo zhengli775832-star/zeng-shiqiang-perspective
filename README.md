@@ -29,6 +29,8 @@
 ├── LICENSE
 ├── docs/
 │   └── launch-article.md    # 发布文案（可直接改成公众号/知乎稿）
+├── assets/
+│   └── wechat-sponsor.jpg   # 微信赞赏码（自愿打赏）
 └── .github/FUNDING.yml      # GitHub Sponsors 入口配置
 ```
 
@@ -68,8 +70,12 @@
 
 - 如果这个 Skill 对你有帮助，欢迎点个 Star，让更多中国人看到。
 - 发现错误或想补充材料，请开 GitHub Issue。
-- 如果账号已开通 GitHub Sponsors，可通过仓库右上角 Sponsor 支持后续更新；其他支持方式（爱发电 / 微信赞赏码）可在 Issue 中联系。
-- 需要定制人物视角 Skill、企业内训或管理咨询，也请通过 Issue 说明需求。
+- 如果账号已开通 GitHub Sponsors，可通过仓库右上角 Sponsor 支持后续更新。
+- 其他支持方式：欢迎用微信扫码给予**自愿打赏**（赞赏码见下图）。赞赏不是交易收款，金额随心意即可，不影响项目免费开源。
+
+<img src="assets/wechat-sponsor.jpg" alt="微信赞赏码" width="280" />
+
+- 需要定制人物视角 Skill、企业内训或管理咨询，请通过 Issue 说明需求（经营类合作另走对公/合同渠道，不用赞赏码）。
 
 ## 声明
 
