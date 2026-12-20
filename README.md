@@ -26,7 +26,10 @@
 │   └── voice.md             # 按场合分类的原话库
 ├── DISCLAIMER.md
 ├── NOTICE.md                # 女娲模板与 MIT 署名
-└── LICENSE
+├── LICENSE
+├── docs/
+│   └── launch-article.md    # 发布文案（可直接改成公众号/知乎稿）
+└── .github/FUNDING.yml      # GitHub Sponsors 入口配置
 ```
 
 调研底稿（六路材料与封存件）未随仓库公开，文献出处已列在 `SKILL.md` 的「来源」一节。
@@ -60,6 +63,13 @@
 - 本仓库原创整理内容采用 MIT License，详见 [LICENSE](LICENSE)。
 - Skill 模板与运行纪律参考「女娲 · Skill造人术」（huashu-nuwa，MIT，Copyright (c) 2026 花叔），详见 [NOTICE.md](NOTICE.md)。
 - 引用的曾仕强著作、节目、访谈与媒体报道内容，版权归原权利人所有。
+
+## 支持与交流
+
+- 如果这个 Skill 对你有帮助，欢迎点个 Star，让更多中国人看到。
+- 发现错误或想补充材料，请开 GitHub Issue。
+- 如果账号已开通 GitHub Sponsors，可通过仓库右上角 Sponsor 支持后续更新；其他支持方式（爱发电 / 微信赞赏码）可在 Issue 中联系。
+- 需要定制人物视角 Skill、企业内训或管理咨询，也请通过 Issue 说明需求。
 
 ## 声明
 
